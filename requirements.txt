@@ -1,0 +1,7 @@
+clickhouse-connect
+streamlit
+pandas
+openpyxl
+boto3
+sqlalchemy
+python-dotenv
